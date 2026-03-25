@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<articulos>
+    <articulo>
+        <titulo>Introducción a HTML5</titulo>
+        <autor>Yannet Carreola Sánchezz</autor>
+        <resumen>HTML5 es la versión más reciente del lenguaje estándar para estructurar y presentar contenido en la web. Ofrece mejoras semánticas, APIs multimedia y mejor soporte para aplicaciones web modernas.</resumen>
+        <secciones>
+            <seccion>
+                <titulo>1. ¿Qué es HTML5?</titulo>
+                <contenido>HTML5 es un lenguaje de marcado que define la estructura de las páginas web. Incluye nuevos elementos semánticos como &lt;header&gt;, &lt;footer&gt;, &lt;main&gt;, &lt;article&gt; y &lt;section&gt; para describir mejor el propósito del contenido.</contenido>
+            </seccion>
+            <seccion>
+                <titulo>2. Características clave</titulo>
+                <contenido>
+                    - Soporte nativo para audio y video con elementos &lt;audio&gt; y &lt;video&gt;.
+                    - APIs de dibujo con Canvas y gráficos vectoriales con SVG.
+                    - Formularios mejorados con nuevos tipos de entrada y validación.
+                    - API de almacenamiento local (localStorage/sessionStorage) y geolocalización.
+                </contenido>
+            </seccion>
+            <seccion>
+                <titulo>3. Ventajas para desarrolladores</titulo>
+                <contenido>
+                    - Mayor accesibilidad y SEO por medio de etiquetas semánticas.
+                    - Menor dependencia de plugins externos (Flash) para multimedia.
+                    - Mejor rendimiento en dispositivos móviles y progresivos.
+                </contenido>
+            </seccion>
+        </secciones>
+    </articulo>
+</articulos>
